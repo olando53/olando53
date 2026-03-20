@@ -1,3 +1,3 @@
 ### Hello World.
 
-<img src="banner.jpg" alt="banner" width="480" />
+<img src="banner.jpg" alt="banner" width="100%" />
